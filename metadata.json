@@ -1,0 +1,6 @@
+{
+  "name": "FENIX PREMIUM STORE",
+  "description": "Production-ready Telegram Premium Subscription Store Bot and real-time Firebase Admin Dashboard with RBAC, UPI QR payment verification, voucher inventory, and audit logging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
